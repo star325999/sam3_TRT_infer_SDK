@@ -1,0 +1,13 @@
+numpy>=1.26
+opencv-python==4.11.0.86
+Pillow>=10
+torch==2.10.0
+torchvision==0.25.0
+cupy-cuda12x==13.6.0
+tensorrt==10.16.1.11
+onnx==1.22.0
+onnxruntime-gpu==1.28.0
+ftfy>=6
+regex>=2024.0
+pytest>=8
+build>=1.2
