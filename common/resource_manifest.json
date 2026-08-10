@@ -1,0 +1,25 @@
+{
+  "weights": {
+    "sam3.pt": {
+      "bytes": 3450062241,
+      "sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e",
+      "role": "Meta SAM3 official checkpoint; preserved unchanged"
+    },
+    "checkpoints_5.pt": {
+      "bytes": 10081246604,
+      "sha256": "778fcf4c1629aadea864f66d55def84e575689104021486af52bc76ae4929899",
+      "role": "original fine-tuning Trainer checkpoint; preserved unchanged"
+    },
+    "sam3_gold_wire_r5_model_fp32.pt": {
+      "bytes": 3371881993,
+      "sha256": "4d2c6026998aab06f95944a4140a4772e89f4816ac04fbeebad2e7d5b20c3c91",
+      "role": "production inference-only FP32 checkpoint"
+    }
+  },
+  "test_data": {
+    "3_2d.jpg": {"bytes": 6317234, "sha256": "fdf25dc2ba793d940600b5d502433ae8d8c7d87728bee70ca7b6b63737871f10"},
+    "41_0.jpg": {"bytes": 41180319, "sha256": "c546c1bb3a8270dc46d6918184aab59e39c6688c000c03f7b18bbb94c9f5f614"},
+    "41_0_golden_mask.png": {"bytes": 84469, "sha256": "0001ce3e4e956f8a669b0e2eba566f3b29e8c4c6e9c02bed7853574cd03a1ae4"},
+    "acceptance_golden.npz": {"bytes": 271789, "sha256": "0a8e73ee12f9e0f511ce645dbb880ef1701e02c13f9562433c71219aeb7e6484"}
+  }
+}

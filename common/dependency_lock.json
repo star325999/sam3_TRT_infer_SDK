@@ -1,0 +1,52 @@
+{
+  "platform": "Windows x64",
+  "python_build_environment": {
+    "python": "3.11.15",
+    "pytorch": "2.10.0+cu128",
+    "torchvision": "0.25.0+cu128",
+    "cuda": "12.8",
+    "tensorrt": "10.16.1.11",
+    "onnx": "1.22.0",
+    "onnxruntime_gpu": "1.28.0",
+    "opencv_python": "4.11.0",
+    "numpy": "2.4.6"
+  },
+  "cpp_build_environment": {
+    "visual_studio": "Visual Studio 2022 Build Tools, v143",
+    "cmake": "4.4.2",
+    "cargo": "1.86.0",
+    "cuda_toolkit": "12.8",
+    "tensorrt": "10.16.1.11",
+    "opencv": {
+      "version": "4.11.0",
+      "repository": "https://github.com/opencv/opencv.git",
+      "commit": "31b0eeea0b44b370fd0712312df4214d4ae1b158"
+    },
+    "tokenizers_cpp": {
+      "version": "0.1.1",
+      "repository": "https://github.com/mlc-ai/tokenizers-cpp.git",
+      "commit": "ae3d2062d4e08c04bdd9bdbcc59eed504463fcca",
+      "local_patches": [
+        "TOKENIZERS_CPP_RUST_FLAGS exposed as a CMake cache variable",
+        "Rust tokenizers dependency pinned exactly to 0.21.0"
+      ]
+    }
+  },
+  "download_pages": {
+    "tensorrt": "https://developer.nvidia.com/tensorrt/download/10x",
+    "cuda_12_8": "https://developer.nvidia.com/cuda-12-8-0-download-archive",
+    "visual_studio_build_tools": "https://visualstudio.microsoft.com/downloads/",
+    "vc_redist_x64": "https://aka.ms/vs/17/release/vc_redist.x64.exe",
+    "rust": "https://rustup.rs/"
+  },
+  "tensorrt_builder_resource_sha256": {
+    "nvinfer_builder_resource_ptx_10.dll": "f4ee4e8746a3aa8082da0870e86294f552fee658b8d8656cae0e9f51b3ffc7ed",
+    "nvinfer_builder_resource_sm75_10.dll": "311a46a11029b1ee7e451237d70fd04963a8e552268529bb90654db8660e7094",
+    "nvinfer_builder_resource_sm80_10.dll": "5d848745cb4891154831eedf4105c25d4469f47a0db89f1939b991ac4e6dfb28",
+    "nvinfer_builder_resource_sm86_10.dll": "a571c968f39ac1c000432a5855f67bf28e160091c25c3c61d97d1e54071148a7",
+    "nvinfer_builder_resource_sm89_10.dll": "7c37d60cd328baa0340bb8c711ce7dd3c14a80f6cb26f8a7e5bc2a56abc0aa01",
+    "nvinfer_builder_resource_sm90_10.dll": "cfc069d0420333f7189a67f3f0e0803e214133f1f9bd90d2f074bbd6950b0df2",
+    "nvinfer_builder_resource_sm100_10.dll": "7a21572d9293ad5608b1e58d9af0e6a8deb8fa88d170fa1fdc1fba49b3e69aad",
+    "nvinfer_builder_resource_sm120_10.dll": "d1babe2c61a220c8b0b7c1d459f12800c1ffe03ac8fe5d0596fe7942f1ab09e2"
+  }
+}

@@ -1,48 +1,24 @@
-# 模型权重
-*.pt
-*.pth
-*.ckpt
-*.safetensors
+# 所有可再生输出只允许进入各模块的 .artifacts
+**/.artifacts/
+**/__pycache__/
+**/.pytest_cache/
+**/*.py[cod]
+**/*.egg-info/
 
-# 导出模型与 TensorRT Engine
+# 防止生成物重新混入源码树（公共权重 .pt 不忽略）
+*.pt 
+*.mp4
 *.onnx
 *.engine
 *.plan
-
-# TensorRT SDK与安装文件
-TensorRT-*/
+*.whl
 *.zip
 *.7z
-*.rar
-
-# 第三方参考源码，保留在本地但不上传
-sam3-main/
-sam3/
-SAM3-TENSORRT-PYTHON-main/
-
-# 测试数据和运行输出
-test_images/
-outputs/
-logs/
 *.log
-
-# Python
-__pycache__/
-*.py[cod]
-.pytest_cache/
-*.egg-info/
-.venv/
-venv/
-
-# 构建文件
 build/
 dist/
-
-# IDE
+outputs/
 .vscode/
 .idea/
-
-# 临时文件
 *.tmp
-*.cache
-test_imgs/
+
